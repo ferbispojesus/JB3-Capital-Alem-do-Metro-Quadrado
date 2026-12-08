@@ -20,3 +20,4 @@ A newsletter sai em um e-mail por semana, toda terça-feira, às 7h, com uma cid
 | 003 | Terça-feira, 17/11/2026 | São José | [edicao.html](emails/003/edicao.html) |
 | 004 | Terça-feira, 24/11/2026 | Tubarão | [edicao.html](emails/004/edicao.html) |
 | 005 | Terça-feira, 01/12/2026 | Florianópolis | [edicao.html](emails/005/edicao.html) |
+| 006 | Terça-feira, 08/12/2026 | Bento Gonçalves | [edicao.html](emails/006/edicao.html) |
