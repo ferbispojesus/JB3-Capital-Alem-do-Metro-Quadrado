@@ -22,5 +22,5 @@ A newsletter sai em um e-mail por semana, toda terça-feira, às 7h, com uma cid
 | 005 | Terça-feira, 01/12/2026 | Florianópolis | [edicao.html](emails/005/edicao.html) |
 | 006 | Terça-feira, 08/12/2026 | Bento Gonçalves | [edicao.html](emails/006/edicao.html) |
 | 007 | Terça-feira, 15/12/2026 | São José | [edicao.html](emails/007/edicao.html) |
-| 008 | Terça-feira, 22/12/2026 | Tubarão | [edicao.html](emails/008/edicao.html) |
-| 009 | Quinta-feira, 24/12/2026 | Edição especial de fim de ano, as quatro cidades | [edicao.html](emails/009/edicao.html) |
+| 008 | Terça-feira, 22/12/2026 | Edição especial de fim de ano, as quatro cidades | [edicao.html](emails/008/edicao.html) |
+| 009 | Quinta-feira, 24/12/2026 | Tubarão | [edicao.html](emails/009/edicao.html) |
